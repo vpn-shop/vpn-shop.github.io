@@ -1,4 +1,4 @@
-# VPN Shop | 12月11日20.8M/S|免费Singbox节点/SSR节点/V2ray节点/Clash节点/Shadowrocket节点节点推荐，在线VPN机场梯子购买推荐  更新时间 2026-12-11 10:06:44
+# VPN Shop | 12月25日19.2M/S|免费Clash节点/V2ray节点/Singbox节点/SSR节点/Shadowrocket节点节点推荐，在线VPN机场梯子购买推荐  更新时间 2026-12-25 10:44:10
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://vpn-shop.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://vpn-shop.github.io/uploads/2026/12/0-20261211.yaml
-- https://vpn-shop.github.io/uploads/2026/12/1-20261211.yaml
-- https://vpn-shop.github.io/uploads/2026/12/2-20261211.yaml
-- https://vpn-shop.github.io/uploads/2026/12/3-20261211.yaml
-- https://vpn-shop.github.io/uploads/2026/12/4-20261211.yaml
+- https://vpn-shop.github.io/uploads/2026/12/0-20261225.yaml
+- https://vpn-shop.github.io/uploads/2026/12/1-20261225.yaml
+- https://vpn-shop.github.io/uploads/2026/12/2-20261225.yaml
+- https://vpn-shop.github.io/uploads/2026/12/3-20261225.yaml
+- https://vpn-shop.github.io/uploads/2026/12/4-20261225.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://vpn-shop.github.io/uploads/2026/12/0-20261211.txt
-- https://vpn-shop.github.io/uploads/2026/12/1-20261211.txt
-- https://vpn-shop.github.io/uploads/2026/12/2-20261211.txt
-- https://vpn-shop.github.io/uploads/2026/12/3-20261211.txt
-- https://vpn-shop.github.io/uploads/2026/12/4-20261211.txt
+- https://vpn-shop.github.io/uploads/2026/12/0-20261225.txt
+- https://vpn-shop.github.io/uploads/2026/12/1-20261225.txt
+- https://vpn-shop.github.io/uploads/2026/12/2-20261225.txt
+- https://vpn-shop.github.io/uploads/2026/12/3-20261225.txt
+- https://vpn-shop.github.io/uploads/2026/12/4-20261225.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://vpn-shop.github.io/uploads/2026/12/20261211.json
+- https://vpn-shop.github.io/uploads/2026/12/20261225.json
 
 ## 更多Clash节点订阅 ：
 
